@@ -1,25 +1,22 @@
-# https---github.com-ZiadtahaM-jqury-website
+# jQuery interactive demos
 
-HTML
+An event landing page built to practise jQuery and Bootstrap: a singer list that expands one item at a time, and a live countdown to the event date.
 
-## Repository status
+## What is in here
 
-This repository is part of Ziad Taha's public portfolio. It may represent a product study, an academic deliverable, or a practical engineering exercise. The current source, commit history, and dependency manifests are the source of truth for implementation status.
+- `index.html` - the page: header, the expanding singer list, and the countdown block.
+- `js/index.js` - the toggle and countdown logic, written by hand in jQuery.
+- `js/jquery.min.js`, `js/bootstrap.bundle.min.js`, `css/`, `webfonts/`, `imgs/` - vendored libraries and assets.
 
-| Detail | Value |
-|---|---|
-| Primary language | https://github.com/ZiadtahaM/https---github.com-ZiadtahaM-jqury-website |
-| Repository |  |
-| Documentation status | Initial project map added during portfolio quality pass |
+## What it does
 
-## Local development
+- Clicking a singer's name opens that row and closes the others.
+- The countdown reads the event date and updates every second with `setInterval`.
 
-Inspect the root directory for the project manifest and follow its declared scripts before attempting a build or deployment. Where no manifest is included, preview the source with the smallest appropriate local tool and avoid inferring an unsupported server, database, authentication, payment, or AI integration.
+## What it is not
 
-## Engineering and security notes
+A front-end exercise, not a production page. Nothing here is fetched from a server: the singer names are written into the HTML and the event date is a variable in `js/index.js`.
 
-Never commit credentials, user data, runtime configuration, or production tokens. Treat external input as untrusted, validate it at the applicable boundary, and add automated build/test checks before using the repository as a deployment source. For feature work, document the user journey, loading/error/empty states, and a rollback path.
+## Running it
 
-## Portfolio context
-
-This project sits within a wider portfolio of React/TypeScript interfaces, Node.js/NestJS services, Arabic/English product experiments, and 3D web work. See the [profile repository](https://github.com/ZiadtahaM) for a curated entry point.
+Open `index.html`. Everything it needs is in the repository, so it works offline.
